@@ -1,0 +1,7 @@
+
+node_modules
+dist
+.env
+_env
+deploy.config.json
+.DS_Store
